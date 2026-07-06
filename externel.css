@@ -1,0 +1,19 @@
+.p1{
+    color: brown;
+    font-size: 40px;
+
+}
+    
+.p2{
+    color: firebrick;
+    font-size: 30px;
+}
+#p3{
+    color: chartreuse;
+    font-size: 60px;
+}
+
+p{
+    color: black;
+    font-size: 15;
+}
